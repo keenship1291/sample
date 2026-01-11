@@ -51,7 +51,7 @@ export default function ProductScroll({
                         resolve(img);
                     };
                     img.onerror = reject;
-                    img.src = `${imageFolder}/ezgif-frame-${frameNum}.png`;
+                    img.src = `${imageFolder}/ezgif-frame-${frameNum}.jpg`;
                 });
                 imagePromises.push(promise);
             }
